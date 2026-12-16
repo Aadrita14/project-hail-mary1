@@ -1,0 +1,190 @@
+body{
+    background-color: #020638;
+    background-image: url("Image/PHM1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #d5e4e0;
+}
+.card {
+    background-color: rgb(41, 2, 2);
+    width: 1500px;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(51, 4, 4, 0.15);
+    box-sizing: border-box;
+}
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+.image-container img {
+    width: 700px;
+    height: 1200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.card2 {
+    background-color: rgb(92, 5, 5);
+    width: 600px;
+    height: 120px;
+    padding: 25px;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(51, 4, 4, 0.15);
+    box-sizing: border-box;
+}
+.card3 {
+    background-color: rgb(58, 1, 1);
+    width: 1600px;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(51, 4, 4, 0.15);
+    box-sizing: border-box;
+    align-items: left;
+}
+h1{
+    color: #ffffff;
+    font-family: Cindie Mono;
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 4px 4px #000000;
+}
+h2{
+    color: #d1c6c6;
+    font-family: Cindie Mono;
+    font-size: 40px;
+    text-align: center;
+}
+h3{
+    color: #e69a9a;
+    font-family: Cindie Mono;
+    font-size: 30px;
+    text-align: left;
+}
+p{
+    font-family: Cindie Mono;
+    font-size: 25px;
+    text-align: left;
+}
+.image-text {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.image-text img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.text-content {
+    flex: 1;
+}
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+.game-card {
+    display: block;
+    text-decoration: none;
+    color: rgb(255, 223, 223);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    background-color: rgb(41, 0, 0);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.quiz-card {
+    width: 1200px;
+    height: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #420d0d;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+#options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+.option-btn {
+    padding: 15px;
+    border: 2px solid #cf432b;
+    border-radius: 12px;
+    background-color: rgb(206, 151, 151);
+    cursor: pointer;
+    font-size: 16px;
+}
+.option-btn:hover {
+    background-color: #e04e4e;
+}
+.option-btn.selected {
+    background-color: #ca5d5d;
+}
+#next-btn, #restart-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ee5252;
+    color: rgb(129, 23, 23);
+    cursor: pointer;
+}
+#restart-btn {
+    display: none;
+}
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.particle {
+    position: absolute;
+    bottom: -30px;
+    color: rgb(236, 170, 170);
+    font-size: 20px;
+    opacity: 0.7;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}

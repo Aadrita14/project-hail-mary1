@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head> <link rel="stylesheet" href="style.css"> <script src="character_quiz.js"></script> <script src="particles.js"></script>
+        <body>
+            <div id="particles"></div>
+            <div class="quiz-card" id="intro-screen">
+
+    <h1>Character Quiz</h1>
+
+    <button onclick="startQuiz()">Start Quiz</button>
+
+</div>
+
+<div class="quiz-card" id="quiz-screen" style="display:none;">
+
+    <p id="question-number"></p>
+    <h2 id="question"></h2>
+
+    <div id="options"></div>
+
+    <button id="next-btn" onclick="nextQuestion()">Next</button>
+
+    <h2 id="result"></h2>
+
+    <button id="restart-btn" onclick="restartQuiz()">Play Again</button>
+
+</div>
+
+        </body>
+    </head>
+</html>
